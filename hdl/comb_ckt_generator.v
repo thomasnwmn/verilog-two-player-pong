@@ -265,10 +265,11 @@ module comb_ckt_generator #(
 					// scoring to the player correctly
 					if (out_right) begin
 						player1_score <= player1_score + 1;
+						player_scored = 0;
 						if (player1_score == win_score - 1) begin
 							game_over <= 1;
 						end
-						player_scored = 0;
+						
 					end else begin
 						player2_score <= player2_score + 1;
 						player_scored = 1;
